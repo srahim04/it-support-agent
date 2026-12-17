@@ -1,0 +1,10 @@
+{
+    "id": "IT-10",
+    "title": "Phishing response",
+    "keywords": [
+        "phishing",
+        "suspicious email",
+        "malicious link"
+    ],
+    "body": "Do not open suspicious attachments or links. Report the message through the approved security reporting channel. Contact security immediately if a suspicious link was opened."
+}

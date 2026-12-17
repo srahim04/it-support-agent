@@ -1,0 +1,11 @@
+{
+    "id": "IT-02",
+    "title": "Multifactor authentication",
+    "keywords": [
+        "mfa",
+        "authenticator",
+        "new phone",
+        "multifactor"
+    ],
+    "body": "Enroll an approved authenticator through the identity portal. Contact the service desk if your registered device is lost. Never approve an authentication request you did not initiate."
+}

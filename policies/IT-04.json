@@ -1,0 +1,11 @@
+{
+    "id": "IT-04",
+    "title": "Microsoft 365 support",
+    "keywords": [
+        "outlook",
+        "microsoft 365",
+        "office 365",
+        "mailbox"
+    ],
+    "body": "Check service availability and account licensing. Restart the affected application if needed. Shared mailbox access requires approval from the mailbox owner."
+}

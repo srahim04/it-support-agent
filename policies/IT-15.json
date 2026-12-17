@@ -1,0 +1,11 @@
+{
+    "id": "IT-15",
+    "title": "Backup and recovery",
+    "keywords": [
+        "backup",
+        "file recovery",
+        "deleted file",
+        "restore file"
+    ],
+    "body": "Check approved version history or recovery options before submitting a recovery request. Restricted file recovery requires authorization from the data owner."
+}

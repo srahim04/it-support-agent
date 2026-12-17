@@ -1,0 +1,12 @@
+{
+    "id": "IT-12",
+    "title": "Printer and network support",
+    "keywords": [
+        "printer",
+        "printing",
+        "wifi",
+        "wi-fi",
+        "wireless"
+    ],
+    "body": "Verify connectivity to the approved network. Check device status and printer queues. Submit a support ticket if basic troubleshooting does not resolve the issue."
+}

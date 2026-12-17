@@ -1,0 +1,10 @@
+{
+    "id": "IT-09",
+    "title": "Employee offboarding",
+    "keywords": [
+        "offboarding",
+        "termination",
+        "employee departure"
+    ],
+    "body": "HR must submit an authorized offboarding request. IT disables accounts, revokes active sessions, and coordinates equipment recovery."
+}

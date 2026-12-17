@@ -1,0 +1,11 @@
+{
+    "id": "IT-11",
+    "title": "Sensitive data handling",
+    "keywords": [
+        "sensitive data",
+        "confidential data",
+        "pii",
+        "personal information"
+    ],
+    "body": "Sensitive information must be stored in approved repositories and shared only with authorized recipients. Do not submit credentials or personal identifiers through chat."
+}

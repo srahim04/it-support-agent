@@ -1,0 +1,11 @@
+{
+    "id": "IT-05",
+    "title": "Endpoint compliance",
+    "keywords": [
+        "device enrollment",
+        "endpoint compliance",
+        "intune",
+        "managed laptop"
+    ],
+    "body": "Company devices must be enrolled in the approved endpoint management system. Encryption, security updates, and endpoint protection are required."
+}

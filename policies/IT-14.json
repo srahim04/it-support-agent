@@ -1,0 +1,10 @@
+{
+    "id": "IT-14",
+    "title": "Change management",
+    "keywords": [
+        "change request",
+        "deployment",
+        "production change"
+    ],
+    "body": "Production changes require documented approval, risk assessment, testing, and a rollback plan. Changes must occur during an authorized maintenance window."
+}

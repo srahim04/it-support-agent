@@ -1,0 +1,10 @@
+{
+    "id": "IT-08",
+    "title": "Employee onboarding",
+    "keywords": [
+        "onboarding",
+        "new hire",
+        "new employee"
+    ],
+    "body": "Hiring managers must submit approved onboarding requests before the employee's start date. IT verifies account provisioning, device enrollment, and MFA."
+}

@@ -1,0 +1,11 @@
+{
+    "id": "IT-07",
+    "title": "Application access",
+    "keywords": [
+        "application access",
+        "access request",
+        "permissions",
+        "shared folder"
+    ],
+    "body": "Access requests must include the application, requested role, and business justification. Permissions must follow the principle of least privilege."
+}

@@ -1,0 +1,11 @@
+{
+    "id": "IT-13",
+    "title": "Incident management",
+    "keywords": [
+        "outage",
+        "incident",
+        "escalation",
+        "service outage"
+    ],
+    "body": "Incidents are prioritized according to business impact and urgency. Widespread critical incidents must be escalated to the incident lead."
+}

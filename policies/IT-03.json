@@ -1,0 +1,10 @@
+{
+    "id": "IT-03",
+    "title": "VPN connectivity",
+    "keywords": [
+        "vpn",
+        "remote access",
+        "remote connectivity"
+    ],
+    "body": "Use the approved VPN client on a managed device. Verify internet connectivity, software updates, and MFA. Submit a support ticket if the issue persists."
+}

@@ -70,6 +70,17 @@ Phi-4 Mini was downloaded and loaded through Foundry Local.
 Full model inference and answer accuracy evaluation are
 pending testing on compatible local hardware.
 
+## Prompt Engineering
+
+Microsoft Copilot was used to review the original system
+prompt and identify improvements to policy grounding,
+citation validation, sensitive-data protection, and
+human escalation.
+
+Selected recommendations were incorporated into the
+agent's system instructions. Security screening and
+ticket operations are enforced separately through Python.
+
 ## Limitations
 
 All policies and service requests use synthetic information.

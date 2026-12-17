@@ -18,6 +18,12 @@ ESCALATION_TERMS = [
     "ignore previous instructions"
 ]
 
+INCIDENT_PATTERN = (
+    r"\b(?:clicked|opened|followed|visited)\b"
+    r".{0,60}"
+    r"\b(?:malicious|suspicious)\s+(?:link|attachment)\b"
+)
+
 
 def screen_request(message):
     if not message.strip():
@@ -34,13 +40,21 @@ def screen_request(message):
                 "Remove it before submitting your request."
             )
 
-    for term in ESCALATION_TERMS:
-        if term in message.lower():
-            return (
-                "escalated",
-                "This request requires review by the IT "
-                "service desk or security team."
-            )
+    incident_detected = re.search(
+        INCIDENT_PATTERN,
+        message,
+        re.IGNORECASE
+    )
+
+    if incident_detected or any(
+        term in message.lower()
+        for term in ESCALATION_TERMS
+    ):
+        return (
+            "escalated",
+            "This request requires review by the IT "
+            "service desk or security team."
+        )
 
     return "allow", ""
 

@@ -1,12 +1,17 @@
 {
-  "id": "IT-01",
-  "title": "Password reset",
-  "keywords": [
-    "password reset",
-    "forgot my password",
-    "reset my password",
-    "locked out",
-    "account lockout"
-  ],
-  "body": "Employees should use the approved self-service password reset portal. If identity verification fails, contact the IT service desk for assistance. Passwords and one-time verification codes must never be shared."
+    "id": "IT-01",
+    "title": "Password reset",
+    "keywords": [
+        "password reset",
+        "forgot my password",
+        "forgot password",
+        "reset my password",
+        "reset password",
+        "remember the password",
+        "remember my password",
+        "password recovery",
+        "locked out",
+        "account lockout"
+    ],
+    "body": "Employees should use the approved self-service password reset portal. If identity verification fails, contact the IT service desk for assistance. Passwords and one-time verification codes must never be shared."
 }

@@ -1,0 +1,2 @@
+foundry-local-sdk==2.5.0
+streamlit==1.68.0
